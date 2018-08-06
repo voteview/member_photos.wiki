@@ -5,7 +5,7 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 | Howard Coffin | 1905 | Findagrave user submission via 1945 Rotarian magazine scan | ✅
 | James P. Scoblick | 8290 | [Newspaper coverage of a criminal conviction](http://thetimes-tribune.com/news/local-history-former-congressman-his-brothers-jailed-after-bank-scam-1.2045214) | ✅
 | Monroe M. Redden | 7774 | [University yearbook](http://www.ncpedia.org/biography/redden-monroe-minor) | ✅
-| Several PA Reps.* | - | [State House biography] (http://www.legis.state.pa.us/cfdocs/legis/BiosHistory/ViewAll.cfm?body=H) | ✅
+| Several PA Reps.* | - | [State House biography](http://www.legis.state.pa.us/cfdocs/legis/BiosHistory/ViewAll.cfm?body=H) | ✅
 | Several Texas Reps.* | - | ["Representing Texas" book](https://books.google.com/books?id=-14gbMQftG0C) |
 | Nathaniel Chipman | 1706 | Findagrave user submission via Henry Sheldon Museum of Vermont History | ✅
 | Robert Henry Golsborough | 3655 | [Portrait by Charles Wilson Peale, public domain](https://www.wikiart.org/en/charles-willson-peale/robert-goldsborough-and-family-1787) | ✅
