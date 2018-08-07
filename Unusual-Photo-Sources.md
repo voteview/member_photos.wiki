@@ -19,5 +19,8 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 William Duhurst Merrick: https://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=merrick&GSfn=william&GSby=1793&GSbyrel=in&GSdyrel=all&GSob=n&GRid=7143880&df=all&
 
 Newspapers.com links (paywall):
-https://www.newspapers.com/newspage/359011295/ - 002821
-https://www.newspapers.com/image/109589587/ - 006901
+
+* https://www.newspapers.com/newspage/359011295/ - 002821
+* https://www.newspapers.com/image/109589587/ - 006901
+* https://www.newspapers.com/image/443395834 - 007678
+* Daily Herald 1964 - 007980
