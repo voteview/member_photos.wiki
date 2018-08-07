@@ -17,3 +17,6 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 
 **Find better quality?**
 William Duhurst Merrick: https://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=merrick&GSfn=william&GSby=1793&GSbyrel=in&GSdyrel=all&GSob=n&GRid=7143880&df=all&
+
+Newspapers.com links (paywall):
+https://www.newspapers.com/newspage/359011295/ - 002821
