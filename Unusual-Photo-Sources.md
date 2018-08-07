@@ -20,3 +20,4 @@ William Duhurst Merrick: https://www.findagrave.com/cgi-bin/fg.cgi?page=gr&GSln=
 
 Newspapers.com links (paywall):
 https://www.newspapers.com/newspage/359011295/ - 002821
+https://www.newspapers.com/image/109589587/ - 006901
