@@ -3,13 +3,14 @@ National Sources:
 
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
 - Connecticut State Register
-- Missouri Blue Book
 - Illinois Blue Book
-- Nebraska Blue Book
 - Minnesota Blue Book
-- Wisconsin Blue Book
+- Missouri Blue Book
+- North Carolina manual
 - Pennsylvania State Legislature and State Senate
+- Nebraska Blue Book
 - Representing Texas book
+- Wisconsin Blue Book
 
 Not exhausted:
 - Pennsylvania Manual (mostly under copyright, somehow?)
