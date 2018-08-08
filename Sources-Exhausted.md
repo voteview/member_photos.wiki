@@ -7,6 +7,7 @@ State Registers / Blue Books / Statewide resources:
 - Illinois Blue Book
 - Nebraska Blue Book
 - Minnesota Blue Book
+- Wisconsin Blue Book
 - Pennsylvania State Legislature and State Senate
 - Representing Texas book
 
