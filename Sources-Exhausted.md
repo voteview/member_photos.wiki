@@ -11,6 +11,9 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Pennsylvania State Legislature and State Senate
 - Representing Texas book
 
+Not exhausted:
+- Pennsylvania Manual (mostly under copyright, somehow?)
+
 Completed States:
 - Alaska
 - Arizona
