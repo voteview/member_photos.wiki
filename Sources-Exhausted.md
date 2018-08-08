@@ -11,14 +11,14 @@ State Registers / Blue Books / Statewide resources:
 - Representing Texas book
 
 Completed States:
-Alaska
-Arizona
-Hawaii
-Idaho
-Montana
-New Mexico
-North Dakota
-Oklahoma
-South Dakota
-Utah
-Wyoming
+- Alaska
+- Arizona
+- Hawaii
+- Idaho
+- Montana
+- New Mexico
+- North Dakota
+- Oklahoma
+- South Dakota
+- Utah
+- Wyoming
