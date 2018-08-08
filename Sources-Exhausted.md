@@ -1,7 +1,7 @@
 National Sources:
 - Congressional Pictorial Directory
 
-State Registers / Blue Books / Statewide resources:
+State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
 - Connecticut State Register
 - Missouri Blue Book
 - Illinois Blue Book
