@@ -12,6 +12,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Michigan Blue Book
 - Minnesota Blue Book (Legislative Manual)
 - Missouri Blue Book
+- New York Red Book
 - North Carolina manual
 - Pennsylvania State Legislature and State Senate
 - Nebraska Blue Book
