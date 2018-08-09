@@ -17,7 +17,9 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Pennsylvania State Legislature and State Senate
 - Nebraska Blue Book
 - Representing Texas book
+- West Virginia Blue Book
 - Wisconsin Blue Book
+
 
 Not exhausted:
 - Pennsylvania Manual (mostly under copyright, somehow?)
