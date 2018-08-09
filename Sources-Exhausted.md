@@ -8,6 +8,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Georgia Official Register
 - Illinois Blue Book
 - Iowa Red Book
+- Massachusetts Manual for the General Court
 - Michigan Blue Book
 - Minnesota Blue Book
 - Missouri Blue Book
