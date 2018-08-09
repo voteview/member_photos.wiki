@@ -3,6 +3,7 @@ National Sources:
 
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
 - Alabama Official and Statistical Register
+- Arkansas Historical Report of the Secretary of State
 - Connecticut State Register
 - Georgia Official Register
 - Illinois Blue Book
