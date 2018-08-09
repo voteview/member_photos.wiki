@@ -2,6 +2,7 @@ National Sources:
 - Congressional Pictorial Directory
 
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
+- Alabama Official and Statistical Register
 - Connecticut State Register
 - Georgia Official Register
 - Illinois Blue Book
