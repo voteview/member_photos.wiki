@@ -4,6 +4,8 @@ National Sources:
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
 - Connecticut State Register
 - Illinois Blue Book
+- Iowa Red Book
+- Michigan Blue Book
 - Minnesota Blue Book
 - Missouri Blue Book
 - North Carolina manual
