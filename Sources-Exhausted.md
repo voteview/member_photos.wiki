@@ -35,4 +35,5 @@ Completed States:
 - Oklahoma
 - South Dakota
 - Utah
+- Washington
 - Wyoming
