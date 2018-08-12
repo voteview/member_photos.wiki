@@ -1,5 +1,9 @@
 National Sources:
 - Congressional Pictorial Directory
+- "Autobiographies and portraits of the President, cabinet, Supreme court, and Fifty-fifth Congress"
+- "The United States Red Book" (54th congress)
+- "McClees' gallery of photographic portraits of the senators, representatives & delegates of the thirty-fifth Congress." -- photo of Caruthers missing online, get paper copy?
+- "Who's Who in the Pacific Southwest"
 
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
 - Alabama Official and Statistical Register
@@ -7,6 +11,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Connecticut State Register
 - Georgia Official Register
 - Illinois Blue Book
+- Biographical dictionary and portrait gallery of the representative men of the United States (Illinois)
 - Iowa Red Book
 - Massachusetts Manual for the General Court
 - Michigan Blue Book
@@ -19,7 +24,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Representing Texas book
 - West Virginia Blue Book
 - Wisconsin Blue Book
-
+- "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
 Not exhausted:
 - Pennsylvania Manual (mostly under copyright, somehow?)
