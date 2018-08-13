@@ -24,6 +24,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Nebraska Blue Book
 - Representing Texas book
 - West Virginia Blue Book
+- Men of West Virginia, 1903
 - Wisconsin Blue Book
 - "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
