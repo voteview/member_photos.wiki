@@ -2,6 +2,7 @@ National Sources:
 - Congressional Pictorial Directory
 - "Autobiographies and portraits of the President, cabinet, Supreme court, and Fifty-fifth Congress"
 - "The United States Red Book" (54th congress)
+- "Public men of to-day; being biographies of the President and Vice-president of the United States, each member of the Cabinet, the United States senators and the members of the House of representatives of the Forty-seventh Congress, the chief justice and the justices of the Supreme court of the United States, and of the governors of the several states" (47th Congress)
 - "McClees' gallery of photographic portraits of the senators, representatives & delegates of the thirty-fifth Congress." -- photo of Caruthers missing online, get paper copy?
 - "Who's Who in the Pacific Southwest"
 
