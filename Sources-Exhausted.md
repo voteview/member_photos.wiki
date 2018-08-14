@@ -34,8 +34,10 @@ Not exhausted:
 Completed States:
 - Alaska
 - Arizona
+- Colorado
 - Hawaii
 - Idaho
+- Minnesota
 - Montana
 - New Mexico
 - North Dakota
