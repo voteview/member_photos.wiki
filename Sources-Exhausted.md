@@ -14,8 +14,10 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Connecticut State Register
 - Georgia Official Register
 - Illinois Blue Book
+- Who's Who In Indiana Politics (1944)
 - Biographical dictionary and portrait gallery of the representative men of the United States (Illinois)
 - Iowa Red Book
+- Kansas Blue Book 1897
 - Massachusetts Manual for the General Court
 - Michigan Blue Book
 - Minnesota Blue Book (Legislative Manual)
@@ -31,7 +33,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
 Not exhausted:
-- Pennsylvania Manual (mostly under copyright, somehow?)
+- Pennsylvania Manual (mostly under copyright, somehow?) -- have requested 1943, 1939. UCLA has copies going back to 1925 so we are going to go through those.
 
 Completed States:
 - Alaska
