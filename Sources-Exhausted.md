@@ -25,6 +25,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - New York Red Book
 - North Carolina manual
 - Pennsylvania State Legislature and State Senate
+- The Pennsylvania Manual (1939-)
 - Nebraska Blue Book
 - Representing Texas book
 - West Virginia Blue Book
@@ -33,7 +34,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
 Not exhausted:
-- Pennsylvania Manual (mostly under copyright, somehow?) -- have requested 1943, 1939. UCLA has copies going back to 1925 so we are going to go through those.
+- Pennsylvania Manual (mostly under copyright, somehow?) -- have requested 1937, 1935. UCLA has copies going back to 1925 so we are going to go through those.
 
 Completed States:
 - Alaska
