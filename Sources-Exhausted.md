@@ -25,7 +25,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - New York Red Book
 - North Carolina manual
 - Pennsylvania State Legislature and State Senate
-- The Pennsylvania Manual (1939-)
+- The Pennsylvania Manual (1939-) -- most early versions have no photos for federal reps.
 - Nebraska Blue Book
 - Representing Texas book
 - West Virginia Blue Book
