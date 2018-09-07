@@ -25,7 +25,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - New York Red Book
 - North Carolina manual
 - Pennsylvania State Legislature and State Senate
-- The Pennsylvania Manual (1939-) -- most early versions have no photos for federal reps.
+- The Pennsylvania Manual
 - Nebraska Blue Book
 - Representing Texas book (there are 3 more photos in this we haven't yet pulled; Wellborn, Jones, and Moore)
 - West Virginia Blue Book
@@ -33,8 +33,9 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Wisconsin Blue Book
 - "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
-Not exhausted:
-- Pennsylvania Manual (mostly under copyright, somehow?) -- have requested 1937, 1935. UCLA has copies going back to 1925 so we are going to go through those.
+Books that seem like they might have photos but didn't:
+- Congressional Quarterly's "Members of Congress Since 1789"
+- "Biographical Annals of the Civil Government of the United States"
 
 Completed States:
 - Alaska
