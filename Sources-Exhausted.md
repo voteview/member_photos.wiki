@@ -6,7 +6,7 @@ National Sources:
 - 41st Congress: "History of Congress : The Forty-First Congress of the United States, 1869-1871"
 - 40th Congress: "History of Congress: The Fortieth Congress of the United States, 1867-1869"
 - 35th Congress: "McClees' gallery of photographic portraits of the senators, representatives & delegates of the thirty-fifth Congress." -- photo of Caruthers missing online, get paper copy?
-- 30th Congress: "History of Congress, biographical and political comprising memoirs of members of the Congress of the United States drawn from authentic sources." -- has photos for 534, 779, 1656, 4046, 4533, 4613, 4535, 5836, 6273, 8534. We have a digital copy but the photo scans in the digital copy are unacceptable. I put in an ILL with UCBerkeley to get the photos clean.
+- 30th Congress: "History of Congress, biographical and political comprising memoirs of members of the Congress of the United States drawn from authentic sources." -- has photos for 534, 779, 1656, 4046, 4533, 4613, 4535, 5836, 6273, 8534. We have a digital copy but the photo scans in the digital copy are unacceptable. I have a copy of the book now and just need to scan the photos.
 - "Who's Who in the Pacific Southwest"
 
 State Registers / Blue Books / Statewide resources (these are generally useful for 1900+ around when photos became routine in them):
