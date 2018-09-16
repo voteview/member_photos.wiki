@@ -35,6 +35,9 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Wisconsin Blue Book
 - "The Columbian biographical dictionary and portrait gallery of the representative men of the United States : Wisconsin volume"
 
+Web, Misc:
+- [The Strangest Names In American Political History](http://politicalstrangenames.blogspot.com/)
+
 Books that seem like they might have photos but didn't:
 - Congressional Quarterly's "Members of Congress Since 1789"
 - "Biographical Annals of the Civil Government of the United States"
