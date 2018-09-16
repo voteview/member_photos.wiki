@@ -28,6 +28,7 @@ State Registers / Blue Books / Statewide resources (these are generally useful f
 - Pennsylvania State Legislature and State Senate
 - The Pennsylvania Manual
 - Nebraska Blue Book
+- Ohio Official Roster
 - Representing Texas book (there are 3 more photos in this we haven't yet pulled; Wellborn, Jones, and Moore)
 - West Virginia Blue Book
 - Men of West Virginia, 1903
