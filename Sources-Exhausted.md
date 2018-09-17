@@ -51,6 +51,7 @@ Completed States:
 - Minnesota
 - Montana
 - New Mexico
+- Nevada
 - North Dakota
 - Oklahoma
 - South Dakota
