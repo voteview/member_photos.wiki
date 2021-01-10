@@ -48,6 +48,7 @@ Completed States:
 - Colorado
 - Hawaii
 - Idaho
+- Kansas
 - Minnesota
 - Montana
 - New Mexico
